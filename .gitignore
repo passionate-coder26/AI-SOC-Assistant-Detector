@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+ml_models/
+datasets/
+*.joblib
+*.pkl
+network_test_results.csv
